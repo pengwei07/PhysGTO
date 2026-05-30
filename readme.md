@@ -114,11 +114,11 @@ The datasets and corresponding checkpoints can be downloaded from the links belo
 
 datasets link: 
 
-(1) ICP Plasma: [https://drive.google.com/file/d/1eXuMTFevrJyk1NjnQX1V4ZWeTrEg0tvk/view?usp=sharing](https://drive.google.com/drive/folders/1SQBBCaa9UFzLynaT1CRGGEvshH7x8geI?usp=sharing)
+(1) ICP Plasma: https://drive.google.com/file/d/1ALH4f47PNv1B8i2K9hl1-lYfqAjVbomf/view?usp=sharing
 
-(2) Heat Transfer: [https://drive.google.com/file/d/1eXuMTFevrJyk1NjnQX1V4ZWeTrEg0tvk/view?usp=sharing](https://drive.google.com/drive/folders/1r3lFpu8u_Xegwqwa8-2nfnUQMb9gcBVG?usp=sharing)
+(2) Heat Transfer: https://drive.google.com/drive/folders/1r3lFpu8u_Xegwqwa8-2nfnUQMb9gcBVG?usp=sharing
 
-checkpoints link: [https://drive.google.com/file/d/1h7eqbYFZM7Qga5XKV-iF6qYRBQ2HV-6l/view?usp=sharing](https://drive.google.com/drive/folders/1z7-QTssUODVUhP3jGMM5s0xCoCLjoEG0?usp=sharing)
+checkpoints link: https://drive.google.com/drive/folders/1z7-QTssUODVUhP3jGMM5s0xCoCLjoEG0?usp=sharing
 
 **Data Format:**
 
