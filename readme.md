@@ -112,9 +112,13 @@ To facilitate quick testing and result demonstration, we provide a mini dataset 
 
 The datasets and corresponding checkpoints can be downloaded from the links below:
 
-datasets link: https://drive.google.com/file/d/1eXuMTFevrJyk1NjnQX1V4ZWeTrEg0tvk/view?usp=sharing
+datasets link: 
 
-checkpoints link: https://drive.google.com/file/d/1h7eqbYFZM7Qga5XKV-iF6qYRBQ2HV-6l/view?usp=sharing
+(1) ICP Plasma: [https://drive.google.com/file/d/1eXuMTFevrJyk1NjnQX1V4ZWeTrEg0tvk/view?usp=sharing](https://drive.google.com/drive/folders/1SQBBCaa9UFzLynaT1CRGGEvshH7x8geI?usp=sharing)
+
+(2) Heat Transfer: [https://drive.google.com/file/d/1eXuMTFevrJyk1NjnQX1V4ZWeTrEg0tvk/view?usp=sharing](https://drive.google.com/drive/folders/1r3lFpu8u_Xegwqwa8-2nfnUQMb9gcBVG?usp=sharing)
+
+checkpoints link: [https://drive.google.com/file/d/1h7eqbYFZM7Qga5XKV-iF6qYRBQ2HV-6l/view?usp=sharing](https://drive.google.com/drive/folders/1z7-QTssUODVUhP3jGMM5s0xCoCLjoEG0?usp=sharing)
 
 **Data Format:**
 
