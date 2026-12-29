@@ -3,6 +3,7 @@
 **PhysGTO: An Efficient Graph-Transformer Operator for Learning Physical Dynamics with Manifolds Embedding**
 
 [Paper](https://www.nature.com/articles/s44488-026-00008-w) | 
+[arXiv](https://arxiv.org/abs/2512.10227) | 
 [Model](https://huggingface.co/Ropeway/PhysGTO/) | 
 [Code](https://github.com/pengwei07/PhysGTO)
 
