@@ -2,6 +2,10 @@
 
 **PhysGTO: An Efficient Graph-Transformer Operator for Learning Physical Dynamics with Manifolds Embedding**
 
+[Paper](https://www.nature.com/articles/s44488-026-00008-w) | 
+[Model](https://huggingface.co/Ropeway/PhysGTO/) | 
+[Code](https://github.com/pengwei07/PhysGTO)
+
 In this work, we propose a novel neural operator model for performing end-to-end simulations in computational mechanics. Accurate and efficient physical simulations are essential in science and engineering, yet traditional numerical solvers face challenges in computational cost when handling simulations across scenarios involving complex geometries, varying boundary/initial conditions, and diverse physical parameters. In recent years, while deep learning offers promising alternatives, existing methods often struggle with flexibility and generalization, particularly on unstructured meshes, which significantly limits their practical applicability. To address these challenges, we propose PhysGTO, a Graph-Transformer Operator for learning physical dynamics through explicit manifold embeddings, which can achieve state-of-the-art prediction accuracy while significantly reducing the computational cost compared to advanced deep learning models.
 
 <p align="center">
@@ -179,15 +183,17 @@ This flexible input design significantly improves the model’s ability to adapt
 - vtk==9.2.6
 - tensorboardX==2.6
 
+## Citation
 
-## Contact
-
-If you have any questions or want to use the code, please contact [liupw@zju.edu.cn](mailto:liupw@zju.edu.cn).
-
-## Contributing
-
-We welcome contributions to improve the dataset or project. Please submit pull requests for review.
-
-
-
-
+```bibtex
+@article{liu2026physgto,
+  title   = {An efficient graph-transformer operator for learning physical dynamics with manifolds embedding},
+  author  = {Liu, Pengwei and Ren, Xingyu and Wang, Pengkai and Yuan, Hangjie and Hao, Zhongkai and Chen, Guanyu and Xu, Chao and Ni, Dong and Cai, Shengze},
+  journal = {Communications AI \& Computing},
+  volume  = {1},
+  number  = {1},
+  pages   = {9},
+  year    = {2026},
+  doi     = {10.1038/s44488-026-00008-w}
+}
+```
